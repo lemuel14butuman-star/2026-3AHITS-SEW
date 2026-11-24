@@ -22,12 +22,12 @@ class Kont // class ist fast das gleiche wie ein struct in c
         this.Zinssatz = Zinssatz;
     }
 
-    public ein (double einzahlung)
+    public void ein (double einzahlung)
     {
         Kontostand+=einzahlung;
     }
 
-    public aus (double auszahlung)
+    public void aus (double auszahlung)
     {
         Kontostand+=auszahlung;
     }

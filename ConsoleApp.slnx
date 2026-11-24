@@ -7,6 +7,11 @@
     <Project Path="src/Uebung_2_3/Uebung_2_3.csproj" />
     <Project Path="src/Uebung_2_3_Bankkonto/Uebung_2_3_Bankkonto.csproj" />
     <Project Path="src/Uebung_3_3_Apfelmaennchen/Uebung_3_3_Apfelmaennchen.csproj" />
+    <Project Path="src/Uebung_4_1_Stringsmethoden/Uebung_4_1_Stringsmethoden.csproj" />
+    <Project Path="src/Uebung_4_2_Strings_Revers/Uebung_4_2_Strings_Revers.csproj" />
+    <Project Path="src/Uebung_4_3_Strings_Reverse/Uebung_4_3_Strings_Reverse.csproj" />
+    <Project Path="src/Uebung_4_4_Strings_Palidrom/Uebung_4_4_Strings_Palidrom.csproj" />
+    <Project Path="src/Uebung_4_5_Hashtags_Substrings/Uebung_4_4_Hashtags_Substrings.csproj" />
   </Folder>
   <Project Path="src/HelloWorld/HelloWorld.csproj" />
 </Solution>
